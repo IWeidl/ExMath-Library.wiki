@@ -1,4 +1,4 @@
-*Examples
-    *Math
-    *Fraction
-    *Trigonometry
+- Examples
+    - Math
+    - Fraction
+    - Trigonometry
